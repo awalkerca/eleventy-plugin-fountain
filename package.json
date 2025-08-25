@@ -1,0 +1,33 @@
+{
+    "name": "eleventy-plugin-fountain",
+    "version": "1.0.0",
+    "description": "An Eleventy plugin for processing Fountain screenplay format files",
+    "main": "index.js",
+    "type": "module",
+    "keywords": [
+        "eleventy",
+        "plugin",
+        "fountain",
+        "screenplay",
+        "static-site-generator"
+    ],
+    "author": "Andrew",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/yourusername/eleventy-plugin-fountain.git"
+    },
+    "bugs": {
+        "url": "https://github.com/yourusername/eleventy-plugin-fountain/issues"
+    },
+    "homepage": "https://github.com/yourusername/eleventy-plugin-fountain#readme",
+    "engines": {
+        "node": ">=14.0.0"
+    },
+    "peerDependencies": {
+        "@11ty/eleventy": ">=3.0.0"
+    },
+    "dependencies": {
+        "fountain-js": "^1.2.4"
+    }
+}
